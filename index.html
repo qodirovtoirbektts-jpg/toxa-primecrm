@@ -1,493 +1,142 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PrimeCRM — Biznes va sotuvlarni avtomatlashtirish tizimi</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563eb'><path d='M3 3h18v18H3V3zm16 16V5H5v14h14zM7 10h2v7H7v-7zm4-4h2v11h-2V6zm4 7h2v4h-2v-4z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savdogar CRM (Toxa) — Kichik doʻkon va xizmat koʻrsatish uchun mijozlar va sotuv hisobi</title>
+<meta name="description" content="Savdogar CRM telefon, kompyuter va Telegram botda ishlaydi. Kim nimani olgan, kim qancha qarz, qaysi buyurtma kechikkan — hammasini bir qarashda koʻrasiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#4338ca;--dark:#100e35;--accent:#16a34a;--soft:#f1f1fd;--font:'Space Grotesk'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span><span>Savdogar CRM <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Sinovni boshlash</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-badge">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        </span>
-        <span class="logo-text">Prime<span>CRM</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#imkoniyatlar" class="nav-link">Imkoniyatlar</a>
-        <a href="#voronka" class="nav-link">Sotuv voronkasi</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#tariflar" class="nav-link">Tariflar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#boglanish" class="btn btn-primary nav-btn">14 kun bepul</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Kichik doʻkon va xizmat koʻrsatish uchun mijozlar va sotuv hisobi</p>
+      <h1>Mijozlar, qarzlar va buyurtmalar — daftardan emas, bitta ekrandan</h1>
+      <p class="lead">Savdogar CRM telefon, kompyuter va Telegram botda ishlaydi. Kim nimani olgan, kim qancha qarz, qaysi buyurtma kechikkan — hammasini bir qarashda koʻrasiz.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Sinovni boshlash</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>14 kun bepul sinov</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Toʻliq oʻzbek tilida</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Click va Payme bilan ulanadi</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c03.jpg" alt="Savdogar CRM" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="badge"><i class="fa-solid fa-fire" aria-hidden="true"></i> Zamonaviy biznes boshqaruvi</div>
-        <h1 class="hero-title">Mijozlar bilan ishlash va sotuvlarni toʻliq nazoratga oling</h1>
-        <p class="hero-desc">
-          PrimeCRM — barcha murojaatlar, xodimlar vazifalari va moliyaviy tahlillarni bitta qulay oynada birlashtiruvchi bulutli dastur.
-        </p>
-        <div class="hero-actions">
-          <a href="#boglanish" class="btn btn-primary btn-lg">Demoni sinab koʻrish</a>
-          <a href="#imkoniyatlar" class="btn btn-outline btn-lg">Imkoniyatlarni koʻrish</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <span class="stat-val">+45%</span>
-            <span class="stat-txt">Sotuv konversiyasi</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-val">3 barobar</span>
-            <span class="stat-txt">Tezkor mijoz javobi</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-val">850+</span>
-            <span class="stat-txt">Oʻzbekistonlik kompaniyalar</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="dashboard-mockup">
-          <div class="mockup-header">
-            <div class="mockup-dots">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="mockup-title">primecrm.app/dashboard</div>
-          </div>
-          <div class="mockup-body">
-            <div class="mockup-summary">
-              <div class="summary-item">
-                <span class="s-label">Oylik tushum</span>
-                <span class="s-val">148 500 000 soʻm</span>
-                <span class="s-growth">+24% oʻsish</span>
-              </div>
-              <div class="summary-item">
-                <span class="s-label">Yangi lidlar</span>
-                <span class="s-val">642 ta</span>
-                <span class="s-growth text-blue">89 ta faol</span>
-              </div>
-            </div>
-            <div class="mockup-chart">
-              <div class="chart-bar" style="height: 45%;"><span>Dush</span></div>
-              <div class="chart-bar" style="height: 65%;"><span>Sesh</span></div>
-              <div class="chart-bar" style="height: 55%;"><span>Chor</span></div>
-              <div class="chart-bar" style="height: 85%;"><span>Pay</span></div>
-              <div class="chart-bar active" style="height: 98%;"><span>Jum</span></div>
-              <div class="chart-bar" style="height: 70%;"><span>Shan</span></div>
-              <div class="chart-bar" style="height: 40%;"><span>Yak</span></div>
-            </div>
-            <div class="mockup-list">
-              <div class="list-row">
-                <span class="avatar-circle">AK</span>
-                <div class="row-info">
-                  <strong>Akmal Karimov</strong>
-                  <small>Telegram orqali murojaat</small>
-                </div>
-                <span class="status-pill status-new">Yangi lid</span>
-              </div>
-              <div class="list-row">
-                <span class="avatar-circle">ST</span>
-                <div class="row-info">
-                  <strong>Saida Toʻrayeva</strong>
-                  <small>Shartnoma kutilmoqda</small>
-                </div>
-                <span class="status-pill status-deal">28 000 000 soʻm</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Tariflar" aria-selected="false">Tariflar</button><button type="button" role="tab" data-g="Qoʻshimchalar" aria-selected="false">Qoʻshimchalar</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Tariflar">
+        <div><h3>Boshlangʻich</h3><p>1 foydalanuvchi, 500 tagacha mijoz, Telegram bot</p></div>
+        <div class="price"><b>149 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tariflar">
+        <div><h3>Biznes</h3><p>5 foydalanuvchi, cheksiz mijoz, ombor hisobi</p></div>
+        <div class="price"><b>390 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tariflar">
+        <div><h3>Tarmoq</h3><p>Bir nechta filial, rollar va hisobotlar</p></div>
+        <div class="price"><b>890 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Qoʻshimchalar">
+        <div><h3>Maʼlumotlarni koʻchirish</h3><p>Excel yoki eski dasturdan mijoz va mahsulotlarni koʻchiramiz</p></div>
+        <div class="price"><b>500 000 soʻm</b><span>/ bir marta</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Qoʻshimchalar">
+        <div><h3>SMS xabarnoma</h3><p>Mijozga buyurtma va qarz haqida SMS</p></div>
+        <div class="price"><b>90 soʻm</b><span>/ SMS</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Qoʻshimchalar">
+        <div><h3>Xodimlarni oʻrgatish</h3><p>Ofisingizga kelib 2 soatlik dars</p></div>
+        <div class="price"><b>300 000 soʻm</b><span>/ tashrif</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- IMKONIYATLAR -->
-  <section class="section bg-light" id="imkoniyatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Kuchli vositalar</span>
-        <h2 class="section-title">Biznesingizni rivojlantiruvchi asosiy funksiyalar</h2>
-        <p class="section-desc">Keraksiz qiyinchiliklarsiz, har bir boʻlim uchun tushunarli va sodda interfeys.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-          </div>
-          <h3>Yagona mijozlar bazasi</h3>
-          <p>Har bir mijozning toʻliq tarixi, qoʻngʻiroqlari, xaridlari va xohishlari bitta kartochkada saqlanadi.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-          </div>
-          <h3>Telegram va Instagram integratsiyasi</h3>
-          <p>Menejerlar barcha ijtimoiy tarmoq xabarlariga toʻgʻridan-toʻgʻri CRM ichidan bir zumda javob beradi.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-          </div>
-          <h3>Avtomatlashgan hisobotlar</h3>
-          <p>Qaysi reklama manbasi koʻproq daromad keltirayotganini va har bir xodimning samaradorligini real vaqtda koʻring.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3>Eslatmalar va vazifalar</h3>
-          <p>Tizim qoʻngʻiroq qilish, shartnoma yuborish yoki toʻlovni eslatish vaqtini avtomatik eslatib turadi.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c09.jpg" alt="Savdogar CRM" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Bozordagi doʻkondorlar bilan birga yasalgan</h2>
+      <p>Dasturni birinchi marta Chorsu bozoridagi oʻnta doʻkon bilan sinab koʻrganmiz. Ular soʻragan narsalar — nasiya daftari, kunlik kassa, «kim kelmay qoʻydi» roʻyxati — bugun dasturning asosiy qismi. Murakkab sozlamalar yoʻq: birinchi kuni oʻzingiz ishlatib ketasiz.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Maʼlumotlar Oʻzbekistondagi serverlarda</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Har kuni avtomatik zaxira nusxa</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Qoʻllab-quvvatlash Telegramʼda, 9:00 – 21:00</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SOTUV VORONKASI -->
-  <section class="section" id="voronka">
-    <div class="container funnel-wrapper">
-      <div class="funnel-content">
-        <span class="sub-title">Bosqichma-bosqich</span>
-        <h2 class="section-title">Bitta ham mijoz eʼtibordan chetda qolmaydi</h2>
-        <p class="section-desc">
-          Kanban doskasi koʻrinishidagi vizual voronka orqali har bir bitim qaysi bosqichda turganini darhol bilib olasiz.
-        </p>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Roʻyxatdan oʻting</h3><p>Telefon raqam bilan, 1 daqiqa</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Mijozlarni kiriting</h3><p>Yoki Excel faylni yuklang</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Xodimlarni qoʻshing</h3><p>Har biriga oʻz huquqi</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Ishlay boshlang</h3><p>14 kundan keyin tarifni tanlaysiz</p></li></ol>
+  </div>
+</section>
 
-        <div class="funnel-points">
-          <div class="f-point">
-            <span class="point-num">1</span>
-            <div>
-              <strong>Avtomatik lid yaratish</strong>
-              <p>Sayt, Telegram yoki qoʻngʻiroqdan tushgan soʻrovlar darhol voronkaga tushadi.</p>
-            </div>
-          </div>
-          <div class="f-point">
-            <span class="point-num">2</span>
-            <div>
-              <strong>Xodimlarga teng taqsimlash</strong>
-              <p>Yangi murojaatlar navbatma-navbat boʻsh menejerlarga biriktiriladi.</p>
-            </div>
-          </div>
-          <div class="f-point">
-            <span class="point-num">3</span>
-            <div>
-              <strong>Muvaffaqiyatli yakunlash</strong>
-              <p>Toʻlov qabul qilinib, kvitansiya mijozga avtomatik yuboriladi.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Internet boʻlmasa ishlaydimi?</summary><p>Telefon ilovasi internetsiz ham yozib boradi va internet paydo boʻlganda sinxronlaydi.</p></details>
+    <details><summary>Maʼlumotlarimni boshqa joyga koʻchirib olsam boʻladimi?</summary><p>Ha, istalgan paytda hamma maʼlumotni Excel faylga yuklab olasiz.</p></details>
+    <details><summary>Shartnoma va hisob-faktura berasizlarmi?</summary><p>Ha, yuridik shaxslar uchun shartnoma, hisob-faktura va dalolatnoma beriladi.</p></details>
+  </div>
+</section>
 
-      <div class="funnel-card-box">
-        <div class="kanban-column">
-          <div class="col-head">Yangi lidlar (14)</div>
-          <div class="kanban-item">
-            <span class="item-tag tag-tg">Telegram Bot</span>
-            <h4>"Art Logistic" MCHJ</h4>
-            <p>Korporativ tarif soʻrovi</p>
-            <span class="item-time">12 daqiqa oldin</span>
-          </div>
-          <div class="kanban-item">
-            <span class="item-tag tag-web">Veb-sayt</span>
-            <h4>Jasurbek Sobirov</h4>
-            <p>Yillik obuna arizasi</p>
-            <span class="item-time">28 daqiqa oldin</span>
-          </div>
-        </div>
-
-        <div class="kanban-column active-col">
-          <div class="col-head">Muzokarada (8)</div>
-          <div class="kanban-item">
-            <span class="item-tag tag-call">Qoʻngʻiroq</span>
-            <h4>"Oasis Mega" doʻkoni</h4>
-            <p>Taqdimot oʻtkazildi</p>
-            <span class="item-price">18 500 000 soʻm</span>
-          </div>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Bepul sinovni boshlash</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998712075519">+998 71 207 55 19</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Yakkasaroy tumani, Bobur koʻchasi, 6-uy, IT Park binosi<small>Moʻljal: «Oybek» metrosidan 10 daqiqa</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Dush – Shan 9:00 – 21:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>salom@savdogar-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @savdogar_crm</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Boshlangʻich — 149 000 soʻm</option><option value="x1">Biznes — 390 000 soʻm</option><option value="x2">Tarmoq — 890 000 soʻm</option><option value="x3">Maʼlumotlarni koʻchirish — 500 000 soʻm</option><option value="x4">SMS xabarnoma — 90 soʻm</option><option value="x5">Xodimlarni oʻrgatish — 300 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Xodimlar soni<input id="f-extra" name="extra" type="number" min="1" value="3"></label>
 
-  <!-- AFZALLIKLAR -->
-  <section class="section bg-light" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega PrimeCRM?</span>
-        <h2 class="section-title">Mahalliy biznes talablariga 100% moslashtirilgan</h2>
-        <p class="section-desc">Chet el tizimlariga valyutada ortiqcha pul toʻlamang — barchasi milliy valyutada va oʻzbek tilida.</p>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Sinovni boshlash</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="benefits-grid">
-        <div class="benefit-card">
-          <div class="b-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></div>
-          <h3>Toʻliq oʻzbek tilida</h3>
-          <p>Xodimlaringiz dasturni oʻrganishi uchun haftalab vaqt sarflamaydi. Hamma atamalar va boʻlimlar tushunarli ona tilimizda.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="b-icon"><i class="fa-solid fa-credit-card" aria-hidden="true"></i></div>
-          <h3>Mahalliy toʻlov tizimlari</h3>
-          <p>Click, Payme va Uzum Bank orqali hisob-kitoblar va avtomatik schyot-faktura shakllantirish imkoniyati.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="b-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
-          <h3>Xavfsiz bulutli serverlar</h3>
-          <p>Kompaniyangiz maʼlumotlari shifrlangan holda himoyalanadi va har kuni avtomatik zaxira nusxasi olinadi.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="b-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
-          <h3>Mahalliy qoʻllab-quvvatlash</h3>
-          <p>Har qanday savol yoki sozlash masalasida mutaxassislarimiz Toshkent vaqti bilan doim aloqada.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TARIFLAR -->
-  <section class="section" id="tariflar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Shaffof narxlar</span>
-        <h2 class="section-title">Kompaniyangiz hajmiga mos tarifni tanlang</h2>
-        <p class="section-desc">Yashirin toʻlovlarsiz, istalgan vaqtda tarifni oʻzgartirish mumkin.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <!-- START -->
-        <div class="price-card">
-          <h3 class="p-title">Start</h3>
-          <p class="p-desc">Kichik jamoalar va endi boshlayotganlar uchun</p>
-          <div class="p-price">
-            <span class="p-num">350 000</span>
-            <span class="p-cur">soʻm / oyiga</span>
-          </div>
-          <ul class="p-list">
-            <li>3 tagacha foydalanuvchi</li>
-            <li>Telegram bot integratsiyasi</li>
-            <li>Standart sotuv voronkasi</li>
-            <li>1 000 ta mijoz bazasi</li>
-            <li>Telegram orqali yordam</li>
-          </ul>
-          <a href="#boglanish" class="btn btn-outline btn-block">Ulanish</a>
-        </div>
-
-        <!-- BIZNES -->
-        <div class="price-card popular-price">
-          <div class="pop-badge">Eng ommabop</div>
-          <h3 class="p-title">Biznes</h3>
-          <p class="p-desc">Faol oʻsayotgan savdo va xizmat koʻrsatish jamoalari uchun</p>
-          <div class="p-price">
-            <span class="p-num">790 000</span>
-            <span class="p-cur">soʻm / oyiga</span>
-          </div>
-          <ul class="p-list">
-            <li>10 tagacha foydalanuvchi</li>
-            <li>Telegram + Instagram integratsiyasi</li>
-            <li>IP-telefoniya ulanishi</li>
-            <li>Cheksiz mijozlar bazasi</li>
-            <li>Moliya va tahliliy hisobotlar</li>
-            <li>Shaxsiy menejer biriktiriladi</li>
-          </ul>
-          <a href="#boglanish" class="btn btn-primary btn-block">14 kun bepul boshlash</a>
-        </div>
-
-        <!-- KORPORATIV -->
-        <div class="price-card">
-          <h3 class="p-title">Korporativ</h3>
-          <p class="p-desc">Yirik tashkilotlar va keng tarmoqli korxonalar uchun</p>
-          <div class="p-price">
-            <span class="p-num">1 650 000</span>
-            <span class="p-cur">soʻm / oyiga</span>
-          </div>
-          <ul class="p-list">
-            <li>Cheksiz foydalanuvchilar</li>
-            <li>1C va ERP tizimlari integratsiyasi</li>
-            <li>Xususiy API va modullar</li>
-            <li>Aloqada 24/7 texnik guruh</li>
-            <li>Xodimlarni bepul oʻqitish</li>
-          </ul>
-          <a href="#boglanish" class="btn btn-outline btn-block">Bogʻlanish</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlarimiz yutuqlari</span>
-        <h2 class="section-title">Biznes egalari nima deyishadi?</h2>
-        <p class="section-desc">Muvaffaqiyatli boshqaruv amaliyotidan namunalar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="review-card">
-          <div class="r-quote">“</div>
-          <p class="r-text">
-            PrimeCRMʼni oʻrnatganimizdan soʻng menejerlarimiz birorta ham qoʻngʻiroqni yoʻqotmay qoʻydi. Bir oy ichida sotuvlarimiz 30% dan koʻproqqa oshdi.
-          </p>
-          <div class="r-user">
-            <div class="r-avatar">DM</div>
-            <div>
-              <strong>Dilshodbek Mahmudov</strong>
-              <small>Mebel fabrikasi rahbari, Toshkent</small>
-            </div>
-          </div>
-        </div>
-
-        <div class="review-card">
-          <div class="r-quote">“</div>
-          <p class="r-text">
-            Instagram direct orqali buyurtmalar koʻpaygach xaos boshlangan edi. PrimeCRM orqali 3 ta filialimizni bitta tizimga ulab oldik, hammasi oʻzbek tilida qulay.
-          </p>
-          <div class="r-user">
-            <div class="r-avatar">NS</div>
-            <div>
-              <strong>Nilufar Saidova</strong>
-              <small>Kiyim-kechak doʻkonlari tarmogʻi, Samarqand</small>
-            </div>
-          </div>
-        </div>
-
-        <div class="review-card">
-          <div class="r-quote">“</div>
-          <p class="r-text">
-            Oylik hisobotlarni yigʻishga avval 3 kun sarflardik. Hozir bitta tugmani bosib, kim qancha sotuv qilganini va sof foydani real vaqtda koʻrib turamiz.
-          </p>
-          <div class="r-user">
-            <div class="r-avatar">OR</div>
-            <div>
-              <strong>Otabek Rahmonov</strong>
-              <small>Qurilish mollari distribyutori, Fargʻona</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BOGʻLANISH / DEMO -->
-  <section class="section" id="boglanish">
-    <div class="container">
-      <div class="cta-box">
-        <div class="cta-text">
-          <span class="sub-title text-white">Bepul sinov</span>
-          <h2 class="cta-title">Biznesingizni bugunoq tizimlashtiring</h2>
-          <p class="cta-desc">
-            14 kunlik bepul sinov davriga ega boʻling. Kredit karta kiritish talab qilinmaydi.
-          </p>
-          <div class="cta-checks">
-            <span>✓ 5 daqiqada oʻrnatish</span>
-            <span>✓ Bepul maslahat</span>
-            <span>✓ Texnik sozlashda yordam</span>
-          </div>
-        </div>
-
-        <div class="cta-form-container">
-          <form class="demo-form" action="#boglanish" method="get">
-            <div class="form-group">
-              <label for="company">Kompaniyangiz nomi</label>
-              <input type="text" id="company" placeholder="Masalan: Safir Savdo MCHJ" required>
-            </div>
-            <div class="form-group">
-              <label for="contact-name">Ismingiz</label>
-              <input type="text" id="contact-name" placeholder="Masalan: Jamshid Aliyev" required>
-            </div>
-            <div class="form-group">
-              <label for="phone-num">Telefon raqamingiz</label>
-              <input type="tel" id="phone-num" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="team-size">Jamoa aʼzolari soni</label>
-              <select id="team-size">
-                <option value="1-3">1 - 3 nafar xodim</option>
-                <option value="4-10">4 - 10 nafar xodim</option>
-                <option value="11-30">11 - 30 nafar xodim</option>
-                <option value="30+">30 nafardan koʻp</option>
-              </select>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block btn-lg">Bepul sinovni boshlash</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-badge">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-            </span>
-            <span class="logo-text text-white">Prime<span>CRM</span></span>
-          </div>
-          <p class="brand-desc">
-            Oʻzbekiston biznesi uchun qulay, ishonchli va tezkor sotuvlarni avtomatlashtirish platformasi.
-          </p>
-        </div>
-
-        <div class="footer-links-col">
-          <h4>Mahsulot</h4>
-          <ul>
-            <li><a href="#imkoniyatlar">Imkoniyatlar</a></li>
-            <li><a href="#voronka">Sotuv voronkasi</a></li>
-            <li><a href="#afzalliklar">Nega PrimeCRM?</a></li>
-            <li><a href="#tariflar">Tarif rejalari</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-links-col">
-          <h4>Kompaniya</h4>
-          <ul>
-            <li><a href="#fikrlar">Mijozlar fikrlari</a></li>
-            <li><a href="#boglanish">Demo buyurtma qilish</a></li>
-            <li><a href="#hero">Bosh sahifa</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-links-col">
-          <h4>Bogʻlanish</h4>
-          <p>Toshkent shahri, Yakkasaroy tumani, Shota Rustaveli koʻchasi, 12-uy</p>
-          <p>+998 71 205 10 20</p>
-          <p>info@primecrm-namuna.uz</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 PrimeCRM. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span><span>Savdogar CRM <small>(Toxa)</small></span></a><p>Kichik doʻkon va xizmat koʻrsatish uchun mijozlar va sotuv hisobi.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 71 207 55 19</span><span>Dush – Shan 9:00 – 21:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:US_Army_51408_Luis_Pagan-Arroyo%2C_duty_officer_at_the_U.S._Army_Garrison_Hohenfels_Installation_Operations_Center%2C_might_look_like_your_average_office_worker%2C_but_he_and_his_four_colleagues_are_the_garrison's_behind.jpg">Kristin Bradley (USAG Hohenfels)</a>, Public domain; <a href="https://commons.wikimedia.org/wiki/File:Guardian_Malaysia_Store_Cashier_Counter_Look.jpg">Sukriramli</a>, CC BY-SA 4.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Boshlangʻich","price":149000},{"id":"x1","name":"Biznes","price":390000},{"id":"x2","name":"Tarmoq","price":890000},{"id":"x3","name":"Maʼlumotlarni koʻchirish","price":500000},{"id":"x4","name":"SMS xabarnoma","price":90},{"id":"x5","name":"Xodimlarni oʻrgatish","price":300000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
